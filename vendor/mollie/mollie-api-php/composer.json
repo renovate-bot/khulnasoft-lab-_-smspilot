@@ -55,7 +55,7 @@
     "guzzlehttp/guzzle": "^6.3"
   },
   "require-dev": {
-    "eloquent/liberator": "^2.0",
+    "eloquent/liberator": "^3.0",
     "phpunit/phpunit": "^5.7 || ^6.5 || ^7.1"
   },
   "suggest": {
